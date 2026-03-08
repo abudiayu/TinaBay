@@ -1,0 +1,65 @@
+.theme_indicator {
+  display: none;
+}
+
+body.dark-mode .theme_indicator {
+  background: rgba(44, 44, 44, 0.95);
+  color: #e0e0e0;
+}
+
+.theme_indicator:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.indicator_item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.indicator_label {
+  color: #666;
+  font-weight: 500;
+}
+
+body.dark-mode .indicator_label {
+  color: #b0b0b0;
+}
+
+.color_dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+body.dark-mode .color_dot {
+  border-color: #2c2c2c;
+}
+
+.indicator_value {
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+body.dark-mode .indicator_value {
+  color: #FFD700;
+}
+
+.dark_mode_badge {
+  background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);
+  color: #FFD700;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 11px;
+}
+
+@media screen and (max-width: 720px) {
+  .theme_indicator {
+    display: none;
+  }
+}
